@@ -1,0 +1,65 @@
+/* =========================================
+   MODERN SVG ICONS SYSTEM
+   ========================================= */
+
+.icon {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    vertical-align: middle;
+    fill: currentColor;
+    stroke: currentColor; /* <-- INI TAMBAHAN PENTINGNYA */
+    transition: all 0.3s ease;
+}
+
+.icon-lg {
+    width: 32px;
+    height: 32px;
+}
+
+.icon-xl {
+    width: 48px;
+    height: 48px;
+}
+
+/* Icon Backgrounds for Category/Module Icons */
+.icon-wrapper {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1));
+    backdrop-filter: blur(10px);
+}
+
+/* Specific Icon Styles */
+.icon-physics {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.icon-biology {
+    background: linear-gradient(135deg, #f093fb, #f5576c);
+}
+
+.icon-module {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+.icon-quiz {
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+}
+
+.icon-achievement {
+    background: linear-gradient(135deg, #fa709a, #fee140);
+}
+
+.icon-stats {
+    background: linear-gradient(135deg, #30cfd0, #330867);
+}
+
+/* SVG Icon Definitions */
+.svg-icons {
+    display: none;
+}
